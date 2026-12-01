@@ -98,12 +98,12 @@ export const generateExtensionTypesIndex = (
   const schemaImports = schemaTypes
     .map(
       (type) =>
-        `import { ${type}Schema } from "../entrypoints/apis/dramas/schemas/${type}Schema";`,
+        `import type { ${type}Schema } from "../entrypoints/apis/dramas/schemas/${type}Schema";`,
     )
     .join("\n");
 
   return `// This file is auto-generated from Valibot schemas. Do not edit manually.
-import { InferOutput } from "valibot";
+import type { InferOutput } from "valibot";
 ${schemaImports}
 ${enumExports}
 

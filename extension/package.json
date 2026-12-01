@@ -40,6 +40,8 @@
     "tsx": "catalog:script",
     "typescript": "catalog:build",
     "typescript-eslint": "catalog:build",
+    "vite": "catalog:build",
+    "web-ext": "catalog:build",
     "wxt": "catalog:build"
   },
   "pnpm": {

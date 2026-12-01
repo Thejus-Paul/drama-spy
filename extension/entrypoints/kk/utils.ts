@@ -1,4 +1,4 @@
-import { AiringStatusEnum, DramaShow, WatchStatusEnum } from "@/types";
+import { AiringStatusEnum, type DramaShow, WatchStatusEnum } from "@/types";
 import { flattenObject, isEqual } from "es-toolkit";
 import { INITIAL_DRAMA_DATA, METADATA_KEYS, SELECTORS } from "./constants";
 import messaging from "../messaging";
@@ -130,7 +130,7 @@ const extractDramaInfo = (): ExtractedDramaInfo | null => {
     if (key === "airingStatus")
       drama[key] = value.toLowerCase() as AiringStatusEnum;
     else if (key === "type") dramaType = value;
-    else drama[key] = value;
+    else if (key) drama[key] = value;
   });
 
   return { drama, episodes, dramaType };
