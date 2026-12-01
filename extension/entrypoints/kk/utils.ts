@@ -1,4 +1,4 @@
-import { AiringStatusEnum, DramaShow, WatchStatusEnum } from "@/types";
+import { AiringStatusEnum, type DramaShow, WatchStatusEnum } from "@/types";
 import { flattenObject, isEqual } from "es-toolkit";
 import { INITIAL_DRAMA_DATA, METADATA_KEYS, SELECTORS } from "./constants";
 import messaging from "../messaging";

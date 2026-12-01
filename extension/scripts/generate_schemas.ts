@@ -343,4 +343,4 @@ if (import.meta.url === `file://${process.argv[1]}`) {
 }
 
 // Export for programmatic use
-export { TypeScriptToValibotGenerator, GeneratorConfig };
+export { TypeScriptToValibotGenerator, type GeneratorConfig };

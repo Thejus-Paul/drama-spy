@@ -1,4 +1,4 @@
-import {
+import type {
   Error as GenericError,
   DramaIndex,
   DramaShow,

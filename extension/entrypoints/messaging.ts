@@ -1,5 +1,5 @@
 import { defineExtensionMessaging } from "@webext-core/messaging";
-import { DramaIndex, DramaShow, Error, Success } from "@/types";
+import type { DramaIndex, DramaShow, Error, Success } from "@/types";
 
 interface ProtocolMap {
   createDrama(drama: Partial<DramaShow>): Promise<Success | Error>;

@@ -1,4 +1,4 @@
-import { DramaShow } from "@/types";
+import type { DramaShow } from "@/types";
 
 // Parameter object types for functions with multiple parameters
 export type HandleEpisodeProgressParams = {

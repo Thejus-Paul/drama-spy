@@ -1,4 +1,4 @@
-import { AiringStatusEnum, DramaShow } from "@/types";
+import { AiringStatusEnum, type DramaShow } from "@/types";
 
 export const SELECTORS = {
   footer: "app-footer",
