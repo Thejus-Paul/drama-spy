@@ -3,17 +3,19 @@ ENV["RAILS_ENV"] ||= "test"
 # Start SimpleCov BEFORE anything else
 require "simplecov"
 SimpleCov.start "rails" do
-  add_filter "/test/"
-  add_filter "/config/"
-  add_filter "/vendor/"
+  skip "/test/"
+  skip "/config/"
+  skip "/vendor/"
 
   # Eagerly load all app files to ensure they're tracked
   enable_coverage :line
-  track_files "app/**/*.rb"
+  cover "app/**/*.rb"
 
   # Set coverage requirements
-  minimum_coverage 80
-  minimum_coverage_by_file 60
+  coverage(:line) do
+    minimum 80
+    minimum 60, per: :file
+  end
 end
 
 require_relative "../config/environment"
