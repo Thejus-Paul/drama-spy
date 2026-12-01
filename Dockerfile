@@ -45,6 +45,9 @@ COPY Gemfile Gemfile.lock vendor ./
 
 RUN bundle install && \
     rm -rf ~/.bundle/ "${BUNDLE_PATH}"/ruby/*/cache "${BUNDLE_PATH}"/ruby/*/bundler/gems/*/.git && \
+    # Gem test suites are never loaded; git gems like rails nest them one level deeper.
+    rm -rf "${BUNDLE_PATH}"/ruby/*/gems/*/spec "${BUNDLE_PATH}"/ruby/*/gems/*/test \
+      "${BUNDLE_PATH}"/ruby/*/bundler/gems/*/*/spec "${BUNDLE_PATH}"/ruby/*/bundler/gems/*/*/test && \
     bundle exec bootsnap precompile --gemfile
 
 # Copy application code
