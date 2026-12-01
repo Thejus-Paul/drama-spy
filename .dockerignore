@@ -46,6 +46,7 @@
 # Ignore development files
 /.devcontainer
 /coverage/
+/extension/
 
 # Ignore Docker-related files
 /.dockerignore
