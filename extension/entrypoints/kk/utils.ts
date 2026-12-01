@@ -130,7 +130,7 @@ const extractDramaInfo = (): ExtractedDramaInfo | null => {
     if (key === "airingStatus")
       drama[key] = value.toLowerCase() as AiringStatusEnum;
     else if (key === "type") dramaType = value;
-    else drama[key] = value;
+    else if (key) drama[key] = value;
   });
 
   return { drama, episodes, dramaType };
