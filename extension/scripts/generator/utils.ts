@@ -103,7 +103,7 @@ export const generateExtensionTypesIndex = (
     .join("\n");
 
   return `// This file is auto-generated from Valibot schemas. Do not edit manually.
-import { InferOutput } from "valibot";
+import type { InferOutput } from "valibot";
 ${schemaImports}
 ${enumExports}
 

@@ -1,5 +1,5 @@
 // This file is auto-generated from Valibot schemas. Do not edit manually.
-import { InferOutput } from "valibot";
+import type { InferOutput } from "valibot";
 import { DramaIndexSchema } from "../entrypoints/apis/dramas/schemas/DramaIndexSchema";
 import { DramaShowSchema } from "../entrypoints/apis/dramas/schemas/DramaShowSchema";
 import { ErrorSchema } from "../entrypoints/apis/dramas/schemas/ErrorSchema";
