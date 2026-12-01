@@ -98,7 +98,7 @@ export const generateExtensionTypesIndex = (
   const schemaImports = schemaTypes
     .map(
       (type) =>
-        `import { ${type}Schema } from "../entrypoints/apis/dramas/schemas/${type}Schema";`,
+        `import type { ${type}Schema } from "../entrypoints/apis/dramas/schemas/${type}Schema";`,
     )
     .join("\n");
 
