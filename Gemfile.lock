@@ -289,7 +289,7 @@ GEM
       date
       stringio
     public_suffix (7.1.0)
-    puma (8.1.4)
+    puma (8.2.0)
       nio4r (~> 2.0)
     racc (1.8.1)
     rack (3.2.9)
@@ -560,7 +560,7 @@ CHECKSUMS
   prosopite (2.5.0) sha256=48ed8b147d119c58ad7ea6dfb9ff7f6741053db3161dcc01ccd53b144f2fd689
   psych (5.5.1) sha256=11346963ea1b7c8d394b56fcbed087940589fe8d4cd4b99881c66532883577f3
   public_suffix (7.1.0) sha256=065ce917c650e71ed3b79f29f950cc64bcec8bf360baf664e0d850a8f3d79db9
-  puma (8.1.4) sha256=71859def3f0e055cd10307b608eb629b58d318b38af2e6fbb3aa6f8846c4b912
+  puma (8.2.0) sha256=236da0618bbdfeca3e386cbe62ec186f712ec6f1227a8569a531392dcd9f8fde
   racc (1.8.1) sha256=4a7f6929691dbec8b5209a0b373bc2614882b55fc5d2e447a21aaa691303d62f
   rack (3.2.9) sha256=8235c1d08f0c461bedcff4413bbeba888173e5b09e1332ae951c98f0ee460dcc
   rack-cors (3.0.0) sha256=7b95be61db39606906b61b83bd7203fa802b0ceaaad8fcb2fef39e097bf53f68
